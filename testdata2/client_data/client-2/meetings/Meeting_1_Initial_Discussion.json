@@ -1,0 +1,200 @@
+[
+  {
+    "participant": {
+      "id": 100,
+      "name": "Aman Sanghi",
+      "is_host": true,
+      "platform": "unknown",
+      "extra_data": null
+    },
+    "words": [
+      {
+        "text": "Hi everyone, thanks for joining. Segal, would you like to give us a quick overview of what prompted this meeting?",
+        "start_timestamp": {
+          "relative": 0.0,
+          "absolute": "2025-07-01T13:30:00Z"
+        },
+        "end_timestamp": {
+          "relative": 10.0,
+          "absolute": "2025-07-01T13:30:10Z"
+        }
+      }
+    ]
+  },
+  {
+    "participant": {
+      "id": 101,
+      "name": "Segal Goldman",
+      "is_host": false,
+      "platform": "unknown",
+      "extra_data": null
+    },
+    "words": [
+      {
+        "text": "Sure. Over the last few months, we\u2019ve had recurring issues with the front end of the website\u2014buttons not working, misaligned layouts, and slow mobile rendering. Users are dropping off.",
+        "start_timestamp": {
+          "relative": 11.0,
+          "absolute": "2025-07-01T13:30:11Z"
+        },
+        "end_timestamp": {
+          "relative": 25.5,
+          "absolute": "2025-07-01T13:30:25.500000Z"
+        }
+      }
+    ]
+  },
+  {
+    "participant": {
+      "id": 102,
+      "name": "Ritika Mehra",
+      "is_host": false,
+      "platform": "unknown",
+      "extra_data": null
+    },
+    "words": [
+      {
+        "text": "That definitely sounds like something we can help with. Are there any specific pages or flows you\u2019re getting the most complaints about?",
+        "start_timestamp": {
+          "relative": 26.5,
+          "absolute": "2025-07-01T13:30:26.500000Z"
+        },
+        "end_timestamp": {
+          "relative": 37.5,
+          "absolute": "2025-07-01T13:30:37.500000Z"
+        }
+      }
+    ]
+  },
+  {
+    "participant": {
+      "id": 101,
+      "name": "Segal Goldman",
+      "is_host": false,
+      "platform": "unknown",
+      "extra_data": null
+    },
+    "words": [
+      {
+        "text": "Yes, the property listings, contact forms, and login page are the top three problem areas.",
+        "start_timestamp": {
+          "relative": 38.5,
+          "absolute": "2025-07-01T13:30:38.500000Z"
+        },
+        "end_timestamp": {
+          "relative": 46.0,
+          "absolute": "2025-07-01T13:30:46Z"
+        }
+      }
+    ]
+  },
+  {
+    "participant": {
+      "id": 104,
+      "name": "Vaibhav Rao",
+      "is_host": false,
+      "platform": "unknown",
+      "extra_data": null
+    },
+    "words": [
+      {
+        "text": "Noted. We'll review these thoroughly. Have any backend-related errors been reported?",
+        "start_timestamp": {
+          "relative": 47.0,
+          "absolute": "2025-07-01T13:30:47Z"
+        },
+        "end_timestamp": {
+          "relative": 52.5,
+          "absolute": "2025-07-01T13:30:52.500000Z"
+        }
+      }
+    ]
+  },
+  {
+    "participant": {
+      "id": 101,
+      "name": "Segal Goldman",
+      "is_host": false,
+      "platform": "unknown",
+      "extra_data": null
+    },
+    "words": [
+      {
+        "text": "Actually, yes. Submissions from the contact form sometimes fail silently. We only realize it when a customer follows up.",
+        "start_timestamp": {
+          "relative": 53.5,
+          "absolute": "2025-07-01T13:30:53.500000Z"
+        },
+        "end_timestamp": {
+          "relative": 63.0,
+          "absolute": "2025-07-01T13:31:03Z"
+        }
+      }
+    ]
+  },
+  {
+    "participant": {
+      "id": 103,
+      "name": "Nikhil Bansal",
+      "is_host": false,
+      "platform": "unknown",
+      "extra_data": null
+    },
+    "words": [
+      {
+        "text": "That's critical. We'll need access to server logs and database error logs if possible.",
+        "start_timestamp": {
+          "relative": 64.0,
+          "absolute": "2025-07-01T13:31:04Z"
+        },
+        "end_timestamp": {
+          "relative": 71.0,
+          "absolute": "2025-07-01T13:31:11Z"
+        }
+      }
+    ]
+  },
+  {
+    "participant": {
+      "id": 101,
+      "name": "Segal Goldman",
+      "is_host": false,
+      "platform": "unknown",
+      "extra_data": null
+    },
+    "words": [
+      {
+        "text": "Understood. I\u2019ll arrange access by tomorrow. Let\u2019s aim to fix everything in a defined timeline.",
+        "start_timestamp": {
+          "relative": 72.0,
+          "absolute": "2025-07-01T13:31:12Z"
+        },
+        "end_timestamp": {
+          "relative": 79.5,
+          "absolute": "2025-07-01T13:31:19.500000Z"
+        }
+      }
+    ]
+  },
+  {
+    "participant": {
+      "id": 100,
+      "name": "Aman Sanghi",
+      "is_host": true,
+      "platform": "unknown",
+      "extra_data": null
+    },
+    "words": [
+      {
+        "text": "Perfect. We\u2019ll draft a discovery report based on this and regroup.",
+        "start_timestamp": {
+          "relative": 80.5,
+          "absolute": "2025-07-01T13:31:20.500000Z"
+        },
+        "end_timestamp": {
+          "relative": 86.0,
+          "absolute": "2025-07-01T13:31:26Z"
+        }
+      }
+    ]
+  }
+]

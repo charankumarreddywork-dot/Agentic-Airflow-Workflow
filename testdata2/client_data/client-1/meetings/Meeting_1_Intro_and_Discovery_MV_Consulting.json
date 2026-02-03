@@ -1,0 +1,134 @@
+[
+  {
+    "participant": {
+      "id": 101,
+      "name": "Michael Vlad",
+      "is_host": false,
+      "platform": "unknown",
+      "extra_data": null
+    },
+    "words": [
+      {
+        "text": "Thanks for joining, team. I\u2019m looking to build a new website for my executive recruitment firm\u2014something sleek, branded, and functional.",
+        "start_timestamp": {
+          "relative": 0.0,
+          "absolute": "2025-07-01T10:00:00Z"
+        },
+        "end_timestamp": {
+          "relative": 10.0,
+          "absolute": "2025-07-01T10:00:10Z"
+        }
+      }
+    ]
+  },
+  {
+    "participant": {
+      "id": 100,
+      "name": "Aman Sanghi",
+      "is_host": true,
+      "platform": "unknown",
+      "extra_data": null
+    },
+    "words": [
+      {
+        "text": "Excited to work with you, Michael. Could you elaborate on what kind of user experience and core functionalities you\u2019re looking for?",
+        "start_timestamp": {
+          "relative": 11.0,
+          "absolute": "2025-07-01T10:00:11Z"
+        },
+        "end_timestamp": {
+          "relative": 21.5,
+          "absolute": "2025-07-01T10:00:21.500000Z"
+        }
+      }
+    ]
+  },
+  {
+    "participant": {
+      "id": 101,
+      "name": "Michael Vlad",
+      "is_host": false,
+      "platform": "unknown",
+      "extra_data": null
+    },
+    "words": [
+      {
+        "text": "It should be minimal but powerful\u2014something that makes high-level clients and top-tier candidates feel at home.",
+        "start_timestamp": {
+          "relative": 22.5,
+          "absolute": "2025-07-01T10:00:22.500000Z"
+        },
+        "end_timestamp": {
+          "relative": 30.5,
+          "absolute": "2025-07-01T10:00:30.500000Z"
+        }
+      }
+    ]
+  },
+  {
+    "participant": {
+      "id": 102,
+      "name": "Ritika Mehra",
+      "is_host": false,
+      "platform": "unknown",
+      "extra_data": null
+    },
+    "words": [
+      {
+        "text": "Understood. Would you like to focus on dual user journeys\u2014one for clients and one for candidates?",
+        "start_timestamp": {
+          "relative": 31.5,
+          "absolute": "2025-07-01T10:00:31.500000Z"
+        },
+        "end_timestamp": {
+          "relative": 39.5,
+          "absolute": "2025-07-01T10:00:39.500000Z"
+        }
+      }
+    ]
+  },
+  {
+    "participant": {
+      "id": 101,
+      "name": "Michael Vlad",
+      "is_host": false,
+      "platform": "unknown",
+      "extra_data": null
+    },
+    "words": [
+      {
+        "text": "Exactly. I also want a section for case studies and philanthropic updates.",
+        "start_timestamp": {
+          "relative": 40.5,
+          "absolute": "2025-07-01T10:00:40.500000Z"
+        },
+        "end_timestamp": {
+          "relative": 46.5,
+          "absolute": "2025-07-01T10:00:46.500000Z"
+        }
+      }
+    ]
+  },
+  {
+    "participant": {
+      "id": 104,
+      "name": "Vaibhav Rao",
+      "is_host": false,
+      "platform": "unknown",
+      "extra_data": null
+    },
+    "words": [
+      {
+        "text": "We\u2019ll include a clean UI with accessible navigation, dynamic content sections, and performance-optimized codebase.",
+        "start_timestamp": {
+          "relative": 47.5,
+          "absolute": "2025-07-01T10:00:47.500000Z"
+        },
+        "end_timestamp": {
+          "relative": 54.5,
+          "absolute": "2025-07-01T10:00:54.500000Z"
+        }
+      }
+    ]
+  }
+]

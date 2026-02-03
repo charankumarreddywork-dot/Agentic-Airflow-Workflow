@@ -1,0 +1,134 @@
+[
+  {
+    "participant": {
+      "id": 103,
+      "name": "Nikhil Bansal",
+      "is_host": false,
+      "platform": "unknown",
+      "extra_data": null
+    },
+    "words": [
+      {
+        "text": "Based on our notes, we propose a CMS-based website with separate flows for candidates and clients.",
+        "start_timestamp": {
+          "relative": 0.0,
+          "absolute": "2025-07-01T10:00:00Z"
+        },
+        "end_timestamp": {
+          "relative": 8.0,
+          "absolute": "2025-07-01T10:00:08Z"
+        }
+      }
+    ]
+  },
+  {
+    "participant": {
+      "id": 101,
+      "name": "Michael Vlad",
+      "is_host": false,
+      "platform": "unknown",
+      "extra_data": null
+    },
+    "words": [
+      {
+        "text": "Perfect. I want to use Lever for recruitment tracking. Can it be directly integrated?",
+        "start_timestamp": {
+          "relative": 9.0,
+          "absolute": "2025-07-01T10:00:09Z"
+        },
+        "end_timestamp": {
+          "relative": 16.0,
+          "absolute": "2025-07-01T10:00:16Z"
+        }
+      }
+    ]
+  },
+  {
+    "participant": {
+      "id": 104,
+      "name": "Vaibhav Rao",
+      "is_host": false,
+      "platform": "unknown",
+      "extra_data": null
+    },
+    "words": [
+      {
+        "text": "Yes, their API allows job boards and ATS functionality to be embedded into the site.",
+        "start_timestamp": {
+          "relative": 17.0,
+          "absolute": "2025-07-01T10:00:17Z"
+        },
+        "end_timestamp": {
+          "relative": 24.5,
+          "absolute": "2025-07-01T10:00:24.500000Z"
+        }
+      }
+    ]
+  },
+  {
+    "participant": {
+      "id": 102,
+      "name": "Ritika Mehra",
+      "is_host": false,
+      "platform": "unknown",
+      "extra_data": null
+    },
+    "words": [
+      {
+        "text": "We can implement Strapi or WordPress CMS with custom roles\u2014admin, editor, contributor.",
+        "start_timestamp": {
+          "relative": 25.5,
+          "absolute": "2025-07-01T10:00:25.500000Z"
+        },
+        "end_timestamp": {
+          "relative": 31.5,
+          "absolute": "2025-07-01T10:00:31.500000Z"
+        }
+      }
+    ]
+  },
+  {
+    "participant": {
+      "id": 101,
+      "name": "Michael Vlad",
+      "is_host": false,
+      "platform": "unknown",
+      "extra_data": null
+    },
+    "words": [
+      {
+        "text": "Add the ability to upload resumes and update candidate profiles. Also, I want advanced SEO from day one.",
+        "start_timestamp": {
+          "relative": 32.5,
+          "absolute": "2025-07-01T10:00:32.500000Z"
+        },
+        "end_timestamp": {
+          "relative": 41.5,
+          "absolute": "2025-07-01T10:00:41.500000Z"
+        }
+      }
+    ]
+  },
+  {
+    "participant": {
+      "id": 100,
+      "name": "Aman Sanghi",
+      "is_host": true,
+      "platform": "unknown",
+      "extra_data": null
+    },
+    "words": [
+      {
+        "text": "We'll structure the scope under three modules: Web Design, ATS Integration, and SEO Optimization.",
+        "start_timestamp": {
+          "relative": 42.5,
+          "absolute": "2025-07-01T10:00:42.500000Z"
+        },
+        "end_timestamp": {
+          "relative": 49.5,
+          "absolute": "2025-07-01T10:00:49.500000Z"
+        }
+      }
+    ]
+  }
+]

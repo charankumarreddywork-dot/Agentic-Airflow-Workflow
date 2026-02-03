@@ -1,0 +1,112 @@
+[
+  {
+    "participant": {
+      "id": 101,
+      "name": "Michael Vlad",
+      "is_host": false,
+      "platform": "unknown",
+      "extra_data": null
+    },
+    "words": [
+      {
+        "text": "Let\u2019s map out what each user journey should look like. Candidate side should focus on applications and tips.",
+        "start_timestamp": {
+          "relative": 0.0,
+          "absolute": "2025-07-01T10:00:00Z"
+        },
+        "end_timestamp": {
+          "relative": 9.0,
+          "absolute": "2025-07-01T10:00:09Z"
+        }
+      }
+    ]
+  },
+  {
+    "participant": {
+      "id": 102,
+      "name": "Ritika Mehra",
+      "is_host": false,
+      "platform": "unknown",
+      "extra_data": null
+    },
+    "words": [
+      {
+        "text": "We\u2019ll include educational resources, profile tracking, and future AI-powered job recommendations.",
+        "start_timestamp": {
+          "relative": 10.0,
+          "absolute": "2025-07-01T10:00:10Z"
+        },
+        "end_timestamp": {
+          "relative": 15.5,
+          "absolute": "2025-07-01T10:00:15.500000Z"
+        }
+      }
+    ]
+  },
+  {
+    "participant": {
+      "id": 103,
+      "name": "Nikhil Bansal",
+      "is_host": false,
+      "platform": "unknown",
+      "extra_data": null
+    },
+    "words": [
+      {
+        "text": "On the client side, we\u2019ll highlight your services, results, and have a strong lead-gen form.",
+        "start_timestamp": {
+          "relative": 16.5,
+          "absolute": "2025-07-01T10:00:16.500000Z"
+        },
+        "end_timestamp": {
+          "relative": 24.0,
+          "absolute": "2025-07-01T10:00:24Z"
+        }
+      }
+    ]
+  },
+  {
+    "participant": {
+      "id": 104,
+      "name": "Vaibhav Rao",
+      "is_host": false,
+      "platform": "unknown",
+      "extra_data": null
+    },
+    "words": [
+      {
+        "text": "Philanthropy can go in a dedicated page with storytelling blocks and a donation widget if needed.",
+        "start_timestamp": {
+          "relative": 25.0,
+          "absolute": "2025-07-01T10:00:25Z"
+        },
+        "end_timestamp": {
+          "relative": 33.0,
+          "absolute": "2025-07-01T10:00:33Z"
+        }
+      }
+    ]
+  },
+  {
+    "participant": {
+      "id": 101,
+      "name": "Michael Vlad",
+      "is_host": false,
+      "platform": "unknown",
+      "extra_data": null
+    },
+    "words": [
+      {
+        "text": "Yes, and regular content updates to drive SEO\u2014case studies, whitepapers, interview guides.",
+        "start_timestamp": {
+          "relative": 34.0,
+          "absolute": "2025-07-01T10:00:34Z"
+        },
+        "end_timestamp": {
+          "relative": 40.0,
+          "absolute": "2025-07-01T10:00:40Z"
+        }
+      }
+    ]
+  }
+]

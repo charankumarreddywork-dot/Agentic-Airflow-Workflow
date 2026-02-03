@@ -1,0 +1,178 @@
+[
+  {
+    "participant": {
+      "id": 101,
+      "name": "Segal Goldman",
+      "is_host": false,
+      "platform": "unknown",
+      "extra_data": null
+    },
+    "words": [
+      {
+        "text": "I\u2019ve reviewed the proposal and SOW. It captures all requirements well.",
+        "start_timestamp": {
+          "relative": 0.0,
+          "absolute": "2025-07-01T13:30:00Z"
+        },
+        "end_timestamp": {
+          "relative": 5.5,
+          "absolute": "2025-07-01T13:30:05.500000Z"
+        }
+      }
+    ]
+  },
+  {
+    "participant": {
+      "id": 100,
+      "name": "Aman Sanghi",
+      "is_host": true,
+      "platform": "unknown",
+      "extra_data": null
+    },
+    "words": [
+      {
+        "text": "Excellent. Once you give the formal go-ahead, we\u2019ll start with bug fixing.",
+        "start_timestamp": {
+          "relative": 6.5,
+          "absolute": "2025-07-01T13:30:06.500000Z"
+        },
+        "end_timestamp": {
+          "relative": 12.5,
+          "absolute": "2025-07-01T13:30:12.500000Z"
+        }
+      }
+    ]
+  },
+  {
+    "participant": {
+      "id": 102,
+      "name": "Ritika Mehra",
+      "is_host": false,
+      "platform": "unknown",
+      "extra_data": null
+    },
+    "words": [
+      {
+        "text": "Parallelly, we\u2019ll prepare the SEO roadmap. We\u2019ll kick off the audit while bug fixing progresses.",
+        "start_timestamp": {
+          "relative": 13.5,
+          "absolute": "2025-07-01T13:30:13.500000Z"
+        },
+        "end_timestamp": {
+          "relative": 21.0,
+          "absolute": "2025-07-01T13:30:21Z"
+        }
+      }
+    ]
+  },
+  {
+    "participant": {
+      "id": 101,
+      "name": "Segal Goldman",
+      "is_host": false,
+      "platform": "unknown",
+      "extra_data": null
+    },
+    "words": [
+      {
+        "text": "Let\u2019s go ahead. Please share the countersigned SOW and NDA.",
+        "start_timestamp": {
+          "relative": 22.0,
+          "absolute": "2025-07-01T13:30:22Z"
+        },
+        "end_timestamp": {
+          "relative": 27.0,
+          "absolute": "2025-07-01T13:30:27Z"
+        }
+      }
+    ]
+  },
+  {
+    "participant": {
+      "id": 103,
+      "name": "Nikhil Bansal",
+      "is_host": false,
+      "platform": "unknown",
+      "extra_data": null
+    },
+    "words": [
+      {
+        "text": "On it. You\u2019ll receive the documents by this evening.",
+        "start_timestamp": {
+          "relative": 28.0,
+          "absolute": "2025-07-01T13:30:28Z"
+        },
+        "end_timestamp": {
+          "relative": 32.5,
+          "absolute": "2025-07-01T13:30:32.500000Z"
+        }
+      }
+    ]
+  },
+  {
+    "participant": {
+      "id": 104,
+      "name": "Vaibhav Rao",
+      "is_host": false,
+      "platform": "unknown",
+      "extra_data": null
+    },
+    "words": [
+      {
+        "text": "We\u2019ve also allocated a dedicated QA resource to ensure timely validation.",
+        "start_timestamp": {
+          "relative": 33.5,
+          "absolute": "2025-07-01T13:30:33.500000Z"
+        },
+        "end_timestamp": {
+          "relative": 39.0,
+          "absolute": "2025-07-01T13:30:39Z"
+        }
+      }
+    ]
+  },
+  {
+    "participant": {
+      "id": 101,
+      "name": "Segal Goldman",
+      "is_host": false,
+      "platform": "unknown",
+      "extra_data": null
+    },
+    "words": [
+      {
+        "text": "Appreciated. Let\u2019s target full bug closure in two weeks and SEO rollout in the third.",
+        "start_timestamp": {
+          "relative": 40.0,
+          "absolute": "2025-07-01T13:30:40Z"
+        },
+        "end_timestamp": {
+          "relative": 47.5,
+          "absolute": "2025-07-01T13:30:47.500000Z"
+        }
+      }
+    ]
+  },
+  {
+    "participant": {
+      "id": 100,
+      "name": "Aman Sanghi",
+      "is_host": true,
+      "platform": "unknown",
+      "extra_data": null
+    },
+    "words": [
+      {
+        "text": "Confirmed. We\u2019ll keep you updated with weekly reports.",
+        "start_timestamp": {
+          "relative": 48.5,
+          "absolute": "2025-07-01T13:30:48.500000Z"
+        },
+        "end_timestamp": {
+          "relative": 52.5,
+          "absolute": "2025-07-01T13:30:52.500000Z"
+        }
+      }
+    ]
+  }
+]

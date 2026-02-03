@@ -1,0 +1,112 @@
+[
+  {
+    "participant": {
+      "id": 101,
+      "name": "Michael Vlad",
+      "is_host": false,
+      "platform": "unknown",
+      "extra_data": null
+    },
+    "words": [
+      {
+        "text": "Everything looks aligned. I\u2019ve reviewed the proposal and I\u2019m ready to proceed.",
+        "start_timestamp": {
+          "relative": 0.0,
+          "absolute": "2025-07-01T10:00:00Z"
+        },
+        "end_timestamp": {
+          "relative": 6.0,
+          "absolute": "2025-07-01T10:00:06Z"
+        }
+      }
+    ]
+  },
+  {
+    "participant": {
+      "id": 100,
+      "name": "Aman Sanghi",
+      "is_host": true,
+      "platform": "unknown",
+      "extra_data": null
+    },
+    "words": [
+      {
+        "text": "Wonderful. Once the SOW and NDA are signed, we\u2019ll start design sprints.",
+        "start_timestamp": {
+          "relative": 7.0,
+          "absolute": "2025-07-01T10:00:07Z"
+        },
+        "end_timestamp": {
+          "relative": 13.0,
+          "absolute": "2025-07-01T10:00:13Z"
+        }
+      }
+    ]
+  },
+  {
+    "participant": {
+      "id": 103,
+      "name": "Nikhil Bansal",
+      "is_host": false,
+      "platform": "unknown",
+      "extra_data": null
+    },
+    "words": [
+      {
+        "text": "We\u2019ll share sprint deliverables weekly and review with your feedback.",
+        "start_timestamp": {
+          "relative": 14.0,
+          "absolute": "2025-07-01T10:00:14Z"
+        },
+        "end_timestamp": {
+          "relative": 19.0,
+          "absolute": "2025-07-01T10:00:19Z"
+        }
+      }
+    ]
+  },
+  {
+    "participant": {
+      "id": 102,
+      "name": "Ritika Mehra",
+      "is_host": false,
+      "platform": "unknown",
+      "extra_data": null
+    },
+    "words": [
+      {
+        "text": "Expect your staging site within 3 weeks. Final launch after full testing.",
+        "start_timestamp": {
+          "relative": 20.0,
+          "absolute": "2025-07-01T10:00:20Z"
+        },
+        "end_timestamp": {
+          "relative": 26.0,
+          "absolute": "2025-07-01T10:00:26Z"
+        }
+      }
+    ]
+  },
+  {
+    "participant": {
+      "id": 101,
+      "name": "Michael Vlad",
+      "is_host": false,
+      "platform": "unknown",
+      "extra_data": null
+    },
+    "words": [
+      {
+        "text": "Thanks, team. Let\u2019s make this amazing.",
+        "start_timestamp": {
+          "relative": 27.0,
+          "absolute": "2025-07-01T10:00:27Z"
+        },
+        "end_timestamp": {
+          "relative": 30.0,
+          "absolute": "2025-07-01T10:00:30Z"
+        }
+      }
+    ]
+  }
+]

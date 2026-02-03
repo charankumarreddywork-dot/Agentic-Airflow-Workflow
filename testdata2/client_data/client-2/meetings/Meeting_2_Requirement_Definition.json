@@ -1,0 +1,156 @@
+[
+  {
+    "participant": {
+      "id": 100,
+      "name": "Aman Sanghi",
+      "is_host": true,
+      "platform": "unknown",
+      "extra_data": null
+    },
+    "words": [
+      {
+        "text": "Welcome back. We've analyzed the initial issues. We\u2019d like to walk through our understanding.",
+        "start_timestamp": {
+          "relative": 0.0,
+          "absolute": "2025-07-01T13:30:00Z"
+        },
+        "end_timestamp": {
+          "relative": 7.0,
+          "absolute": "2025-07-01T13:30:07Z"
+        }
+      }
+    ]
+  },
+  {
+    "participant": {
+      "id": 103,
+      "name": "Nikhil Bansal",
+      "is_host": false,
+      "platform": "unknown",
+      "extra_data": null
+    },
+    "words": [
+      {
+        "text": "We\u2019ve listed 28 UI bugs, 15 functional issues, and a few enhancements. Most fall into layout, navigation, form handling, and responsiveness categories.",
+        "start_timestamp": {
+          "relative": 8.0,
+          "absolute": "2025-07-01T13:30:08Z"
+        },
+        "end_timestamp": {
+          "relative": 19.0,
+          "absolute": "2025-07-01T13:30:19Z"
+        }
+      }
+    ]
+  },
+  {
+    "participant": {
+      "id": 101,
+      "name": "Segal Goldman",
+      "is_host": false,
+      "platform": "unknown",
+      "extra_data": null
+    },
+    "words": [
+      {
+        "text": "Sounds accurate. Please make sure responsiveness is tested across both Android and iOS.",
+        "start_timestamp": {
+          "relative": 20.0,
+          "absolute": "2025-07-01T13:30:20Z"
+        },
+        "end_timestamp": {
+          "relative": 26.5,
+          "absolute": "2025-07-01T13:30:26.500000Z"
+        }
+      }
+    ]
+  },
+  {
+    "participant": {
+      "id": 104,
+      "name": "Vaibhav Rao",
+      "is_host": false,
+      "platform": "unknown",
+      "extra_data": null
+    },
+    "words": [
+      {
+        "text": "We\u2019ll test on Chrome, Safari, and Firefox, latest and one prior version, on standard resolutions.",
+        "start_timestamp": {
+          "relative": 27.5,
+          "absolute": "2025-07-01T13:30:27.500000Z"
+        },
+        "end_timestamp": {
+          "relative": 35.0,
+          "absolute": "2025-07-01T13:30:35Z"
+        }
+      }
+    ]
+  },
+  {
+    "participant": {
+      "id": 102,
+      "name": "Ritika Mehra",
+      "is_host": false,
+      "platform": "unknown",
+      "extra_data": null
+    },
+    "words": [
+      {
+        "text": "Also, would you want any analytics hooks or session replay to help catch UI bugs proactively?",
+        "start_timestamp": {
+          "relative": 36.0,
+          "absolute": "2025-07-01T13:30:36Z"
+        },
+        "end_timestamp": {
+          "relative": 44.0,
+          "absolute": "2025-07-01T13:30:44Z"
+        }
+      }
+    ]
+  },
+  {
+    "participant": {
+      "id": 101,
+      "name": "Segal Goldman",
+      "is_host": false,
+      "platform": "unknown",
+      "extra_data": null
+    },
+    "words": [
+      {
+        "text": "That would be helpful. Let\u2019s discuss that as a future enhancement.",
+        "start_timestamp": {
+          "relative": 45.0,
+          "absolute": "2025-07-01T13:30:45Z"
+        },
+        "end_timestamp": {
+          "relative": 50.5,
+          "absolute": "2025-07-01T13:30:50.500000Z"
+        }
+      }
+    ]
+  },
+  {
+    "participant": {
+      "id": 100,
+      "name": "Aman Sanghi",
+      "is_host": true,
+      "platform": "unknown",
+      "extra_data": null
+    },
+    "words": [
+      {
+        "text": "Great. We\u2019re building the SOW around this scope. We\u2019ll detail timelines and hours per category.",
+        "start_timestamp": {
+          "relative": 51.5,
+          "absolute": "2025-07-01T13:30:51.500000Z"
+        },
+        "end_timestamp": {
+          "relative": 59.0,
+          "absolute": "2025-07-01T13:30:59Z"
+        }
+      }
+    ]
+  }
+]

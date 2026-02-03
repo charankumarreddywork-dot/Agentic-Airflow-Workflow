@@ -1,0 +1,178 @@
+[
+  {
+    "participant": {
+      "id": 101,
+      "name": "Segal Goldman",
+      "is_host": false,
+      "platform": "unknown",
+      "extra_data": null
+    },
+    "words": [
+      {
+        "text": "We\u2019ve noticed a significant drop in traffic from Google in the last quarter. Can you help with SEO?",
+        "start_timestamp": {
+          "relative": 0.0,
+          "absolute": "2025-07-01T13:30:00Z"
+        },
+        "end_timestamp": {
+          "relative": 9.0,
+          "absolute": "2025-07-01T13:30:09Z"
+        }
+      }
+    ]
+  },
+  {
+    "participant": {
+      "id": 102,
+      "name": "Ritika Mehra",
+      "is_host": false,
+      "platform": "unknown",
+      "extra_data": null
+    },
+    "words": [
+      {
+        "text": "Definitely. First step is an audit\u2014on-page elements, speed, crawlability, backlinks, etc.",
+        "start_timestamp": {
+          "relative": 10.0,
+          "absolute": "2025-07-01T13:30:10Z"
+        },
+        "end_timestamp": {
+          "relative": 15.5,
+          "absolute": "2025-07-01T13:30:15.500000Z"
+        }
+      }
+    ]
+  },
+  {
+    "participant": {
+      "id": 103,
+      "name": "Nikhil Bansal",
+      "is_host": false,
+      "platform": "unknown",
+      "extra_data": null
+    },
+    "words": [
+      {
+        "text": "From our preview, meta descriptions are inconsistent, and there's minimal internal linking.",
+        "start_timestamp": {
+          "relative": 16.5,
+          "absolute": "2025-07-01T13:30:16.500000Z"
+        },
+        "end_timestamp": {
+          "relative": 22.5,
+          "absolute": "2025-07-01T13:30:22.500000Z"
+        }
+      }
+    ]
+  },
+  {
+    "participant": {
+      "id": 101,
+      "name": "Segal Goldman",
+      "is_host": false,
+      "platform": "unknown",
+      "extra_data": null
+    },
+    "words": [
+      {
+        "text": "What about schema markup and Open Graph for social?",
+        "start_timestamp": {
+          "relative": 23.5,
+          "absolute": "2025-07-01T13:30:23.500000Z"
+        },
+        "end_timestamp": {
+          "relative": 28.0,
+          "absolute": "2025-07-01T13:30:28Z"
+        }
+      }
+    ]
+  },
+  {
+    "participant": {
+      "id": 104,
+      "name": "Vaibhav Rao",
+      "is_host": false,
+      "platform": "unknown",
+      "extra_data": null
+    },
+    "words": [
+      {
+        "text": "We\u2019ll add structured data for listings, business schema for the company, and OG tags for blog and main pages.",
+        "start_timestamp": {
+          "relative": 29.0,
+          "absolute": "2025-07-01T13:30:29Z"
+        },
+        "end_timestamp": {
+          "relative": 38.5,
+          "absolute": "2025-07-01T13:30:38.500000Z"
+        }
+      }
+    ]
+  },
+  {
+    "participant": {
+      "id": 100,
+      "name": "Aman Sanghi",
+      "is_host": true,
+      "platform": "unknown",
+      "extra_data": null
+    },
+    "words": [
+      {
+        "text": "Let\u2019s split the SEO work into on-page, technical, and advanced. We\u2019ll estimate hours for each task.",
+        "start_timestamp": {
+          "relative": 39.5,
+          "absolute": "2025-07-01T13:30:39.500000Z"
+        },
+        "end_timestamp": {
+          "relative": 47.5,
+          "absolute": "2025-07-01T13:30:47.500000Z"
+        }
+      }
+    ]
+  },
+  {
+    "participant": {
+      "id": 101,
+      "name": "Segal Goldman",
+      "is_host": false,
+      "platform": "unknown",
+      "extra_data": null
+    },
+    "words": [
+      {
+        "text": "Good plan. Add reporting as a recurring task too.",
+        "start_timestamp": {
+          "relative": 48.5,
+          "absolute": "2025-07-01T13:30:48.500000Z"
+        },
+        "end_timestamp": {
+          "relative": 53.0,
+          "absolute": "2025-07-01T13:30:53Z"
+        }
+      }
+    ]
+  },
+  {
+    "participant": {
+      "id": 102,
+      "name": "Ritika Mehra",
+      "is_host": false,
+      "platform": "unknown",
+      "extra_data": null
+    },
+    "words": [
+      {
+        "text": "Got it. We\u2019ll provide a roadmap for both bug fixing and SEO in parallel or phased.",
+        "start_timestamp": {
+          "relative": 54.0,
+          "absolute": "2025-07-01T13:30:54Z"
+        },
+        "end_timestamp": {
+          "relative": 62.0,
+          "absolute": "2025-07-01T13:31:02Z"
+        }
+      }
+    ]
+  }
+]
